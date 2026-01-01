@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Account Dismiss Form</title>
+  <title>One App Account Dismiss Form</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
   <style>
     body {
@@ -16,11 +17,13 @@
       align-items: center;
       height: 100vh;
     }
+
     .container {
       width: 100%;
       max-width: 400px;
       text-align: center;
     }
+
     .input-field {
       width: 100%;
       height: 40px;
@@ -32,25 +35,30 @@
       color: white;
       font-size: 14px;
     }
+
     .checkbox-container {
       margin: 20px 0;
       display: flex;
       align-items: center;
     }
+
     .checkbox-container input {
       margin-right: 10px;
     }
+
     .button {
       width: 100%;
-      background-color: #FFDD11;
+      background-color: #1c1c84;
       padding: 10px;
       font-size: 14px;
+      color: white;
       font-weight: bold;
       border: none;
       border-radius: 5px;
       margin-top: 30px;
       cursor: pointer;
     }
+
     .loading {
       display: inline-block;
       width: 16px;
@@ -60,14 +68,18 @@
       border-top-color: white;
       animation: spin 1s linear infinite;
     }
+
     @keyframes spin {
-      to { transform: rotate(360deg); }
+      to {
+        transform: rotate(360deg);
+      }
     }
   </style>
 </head>
+
 <body>
   <div class="container">
-    <h1 class="title">Account Dismiss Form</h1>
+    <h1 class="title">One App <br>Account Dismiss Form</h1>
     <input type="text" id="name" class="input-field" placeholder="Enter Your Name">
     <input type="text" id="phone" class="input-field" placeholder="Enter Your Phone Number">
     <input type="email" id="email" class="input-field" placeholder="Enter Your Email">
@@ -83,7 +95,7 @@
   <script>
     let toastDisplayed = false;
 
-    document.getElementById('submit-btn').addEventListener('click', function() {
+    document.getElementById('submit-btn').addEventListener('click', function () {
       const name = document.getElementById('name').value;
       const phone = document.getElementById('phone').value;
       const email = document.getElementById('email').value;
@@ -101,7 +113,7 @@
             gravity: "top",
             position: "center",
             backgroundColor: "linear-gradient(to right, #FF5F6D, #FFC371)",
-            callback: function() {
+            callback: function () {
               toastDisplayed = false;
             }
           }).showToast();
@@ -124,7 +136,7 @@
             gravity: "top",
             position: "center",
             backgroundColor: "linear-gradient(to right, #00b09b, #96c93d)",
-            callback: function() {
+            callback: function () {
               toastDisplayed = false;
             }
           }).showToast();
@@ -133,4 +145,5 @@
     });
   </script>
 </body>
+
 </html>
